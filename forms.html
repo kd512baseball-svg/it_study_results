@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>formdemo</title>
+</head>
+
+<body>
+    <h1>Form Demo</h1>
+    <form action="/tacos">
+
+        <label for"username">ユーザー名:</label>
+        <input id="username" type="text" placeholder="ユーザー名" name=”username">
+        <P>
+            <label for"password">パスワード:</label>
+            <input id="password" type="password" placeholder="パスワード" name="passsword">
+        </P>
+        <label for"color">色:</label>
+        <input type="color" name="coler">
+        <p>
+            <label for"month">月:</label>
+            <input id="month" type="month" name="month">
+        </p>
+        <label for"time">時間:</label>
+        <input id="time" type="time" name="time">
+        <p>
+            <button type="submit">送信</button>
+            <input type="submit">
+        </p>
+    </form>
+    <form action="https://www.raddit.com/search">
+        <input type="text" name="q">
+        <buttom>raddit search</buttom>
+
+    </form>
+    <form action="https://www.google.com/search">
+        <input type="text" name="q">
+        <button>送信</button>
+    </form>
+
+    <form action="https://www.youtube.com/results">
+        <input type="text" name="search_query">
+        <button>youtube</button>
+    </form>
+
+
+    <h2>属・input</h2>
+    <form action="/birds">
+        <p>
+            <input type="checkbox" name="agree_tos" id="agree">
+            <label for="agree">利用規約に同意します</label>
+        </p>
+
+        <label for="xs">xs</label>
+        <input type="radio" name="size" id="xs" value="xs">
+        <label for="xs">s</label>
+        <input type="radio" name="size" id="s" value="s">
+        <label for="m">m</label>
+        <input type="radio" name="size" id="m" value="m">
+        <button>送信</button>
+
+        <p>
+
+            <label for="meal">食事を選択してください</label>
+            <select name="meal" id="meal">
+                <option value="fish">焼き魚</option>
+                <option value="salad">サラダ</option>
+                <option value="steak" selected>ステーキ </option>
+            </select>
+
+        </p>
+        <p>
+            <label for="cheese">チーズの量</label>
+            <input type="range" id="cheese" min="1" max="10" name="cheese_level" step="7">
+        </p>
+        <p>
+            <label for="comment">その他コメント</label>
+            <br>
+            <textarea id="comment" rows="10" cols="40" placeholdrer="コメントを入力してください"></textarea>
+        </p>
+        <button>送信</button>
+    </form>
+
+    <h2>バリデーションDemo</h2>
+    <form action="/dummy">
+        <label for="first">名前</label>
+        <input type="text" id="first" name="first" required>
+        <p>
+            <label for="username">ユーザー名</label>
+            <input type="text" id="username" name="username" minlength="5" maxlength="20" required>
+        </p>
+        <p>
+            <input type="email">
+            <input type="url">
+        </p>
+        <button>送信</button>
+    </form>
+</body>
+
+</html>
